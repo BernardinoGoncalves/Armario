@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Qual é o nome completo do protagonista de One Piece?",
+    "options": [
+      "Monkey D. Dragon",
+      "Monkey D. Luffy",
+      "Portgas D. Ace",
+      "Gol D. Roger"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é o sonho de Luffy?",
+    "options": [
+      "Ser o mais forte do mundo",
+      "Encontrar o All Blue",
+      "Ser o Rei dos Piratas",
+      "Derrotar todos os Yonkou"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do navio dos Chapéus de Palha após o Going Merry?",
+    "options": [
+      "Red Force",
+      "Thousand Sunny",
+      "Oro Jackson",
+      "Sunny Go"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Quem é o cozinheiro do bando?",
+    "options": [
+      "Usopp",
+      "Zoro",
+      "Sanji",
+      "Brook"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o espadachim do bando dos Chapéus de Palha?",
+    "options": [
+      "Sanji",
+      "Usopp",
+      "Roronoa Zoro",
+      "Franky"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual fruta do diabo Luffy comeu?",
+    "options": [
+      "Mera Mera no Mi",
+      "Gomu Gomu no Mi",
+      "Hito Hito no Mi",
+      "Ope Ope no Mi"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Quem é o navegador do bando?",
+    "options": [
+      "Robin",
+      "Nami",
+      "Vivi",
+      "Perona"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é o arqueólogo(a) do bando?",
+    "options": [
+      "Nami",
+      "Robin",
+      "Hancock",
+      "Tashigi"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é o médico do bando dos Chapéus de Palha?",
+    "options": [
+      "Brook",
+      "Franky",
+      "Tony Tony Chopper",
+      "Usopp"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do tesouro mais famoso do mundo de One Piece?",
+    "options": [
+      "All Blue",
+      "Poneglyph",
+      "One Piece",
+      "Red Line"
+    ],
+    "correct_index": 2
+  }
+]

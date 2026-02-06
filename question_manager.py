@@ -3,13 +3,18 @@ import random
 import os
 
 class QuestionManager:
-    def __init__(self, filepath):
+    def __init__(self, filepath=None):
         self.filepath = filepath
         self.questions = []
         self.current_index = 0
-        self.load_questions()
+        if filepath:
+            self.load_questions()
         
     def load_questions(self):
+        self.load_file(self.filepath)
+
+    def load_file(self, filepath):
+        self.filepath = filepath
         try:
             with open(self.filepath, 'r', encoding='utf-8') as f:
                 self.questions = json.load(f)

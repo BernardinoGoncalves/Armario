@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Qual é o nome completo do protagonista de Naruto?",
+    "options": [
+      "Naruto Hatake",
+      "Naruto Uzumaki",
+      "Naruto Uchiha",
+      "Naruto Hyuga"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é o sonho do Naruto?",
+    "options": [
+      "Se tornar o ninja mais forte",
+      "Se tornar o líder da ANBU",
+      "Se tornar Hokage",
+      "Derrotar todos os Akatsuki"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome da raposa selada dentro do Naruto?",
+    "options": [
+      "Shukaku",
+      "Kurama",
+      "Matatabi",
+      "Gyuki"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é o rival principal de Naruto?",
+    "options": [
+      "Gaara",
+      "Rock Lee",
+      "Sasuke Uchiha",
+      "Neji Hyuga"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual vila é a vila natal de Naruto?",
+    "options": [
+      "Vila da Areia",
+      "Vila da Névoa",
+      "Vila da Folha",
+      "Vila da Pedra"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do sensei do Time 7?",
+    "options": [
+      "Jiraiya",
+      "Iruka",
+      "Kakashi Hatake",
+      "Asuma Sarutobi"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual personagem usa o Sharingan?",
+    "options": [
+      "Naruto",
+      "Sakura",
+      "Sasuke",
+      "Rock Lee"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Quem é o líder da Akatsuki no início da série?",
+    "options": [
+      "Itachi Uchiha",
+      "Pain",
+      "Obito Uchiha",
+      "Madara Uchiha"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é o nome do irmão de Sasuke?",
+    "options": [
+      "Shisui",
+      "Madara",
+      "Obito",
+      "Itachi"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question": "Qual exame decide a promoção a Chunin?",
+    "options": [
+      "Exame ANBU",
+      "Exame Genin",
+      "Exame Hokage",
+      "Exame Chunin"
+    ],
+    "correct_index": 3
+  }
+]

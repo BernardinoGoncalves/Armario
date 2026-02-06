@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Qual é o verdadeiro nome do Homem de Ferro?",
+    "options": [
+      "Steve Rogers",
+      "Tony Stark",
+      "Bruce Banner",
+      "Peter Parker"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual herói tem o martelo Mjölnir?",
+    "options": [
+      "Hulk",
+      "Loki",
+      "Thor",
+      "Odin"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do escudo do Capitão América?",
+    "options": [
+      "Aço",
+      "Adamantium",
+      "Vibranium",
+      "Titânio"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o alter ego do Homem-Aranha?",
+    "options": [
+      "Peter Parker",
+      "Miles Morales",
+      "Eddie Brock",
+      "Harry Osborn"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question": "Quem é o vilão principal de Vingadores: Guerra Infinita?",
+    "options": [
+      "Ultron",
+      "Thanos",
+      "Loki",
+      "Kang"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual heroína é a Feiticeira Escarlate?",
+    "options": [
+      "Natasha Romanoff",
+      "Carol Danvers",
+      "Wanda Maximoff",
+      "Hope Van Dyne"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual herói é conhecido como o Primeiro Vingador?",
+    "options": [
+      "Homem de Ferro",
+      "Thor",
+      "Capitão América",
+      "Soldado Invernal"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do grupo formado pelos principais heróis da Marvel?",
+    "options": [
+      "Liga da Justiça",
+      "X-Men",
+      "Vingadores",
+      "Guardiões"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual personagem é conhecido como o Hulk?",
+    "options": [
+      "Bruce Wayne",
+      "Bruce Banner",
+      "Clark Kent",
+      "Logan"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual herói usa um traje vermelho e preto e luta com katana?",
+    "options": [
+      "Demolidor",
+      "Deadpool",
+      "Gavião Arqueiro",
+      "Wolverine"
+    ],
+    "correct_index": 1
+  }
+]

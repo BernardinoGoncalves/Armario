@@ -1,0 +1,104 @@
+[
+  {
+    "question": "Qual comida a eleven mais gosta de comer",
+    "options": [
+      "pizza",
+      "waffles",
+      "chocolate",
+      "sorvete"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Quem é o chefe de polícia da cidade?",
+    "options": [
+      "brenner",
+      "hopper",
+      "owens",
+      "murray"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Em qual cidade a série se passa?",
+    "options": [
+      "Derry",
+      "Hawkins",
+      "Castle Rock",
+      "Riverdale"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Quem desaparece no começo da série",
+    "options": [
+      "mike",
+      "dustin",
+      "will",
+      "lucas"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "qual jogo os garotos costumam jogar",
+    "options": [
+      "pokémon",
+      "xadrez",
+      "dungeons & dragons",
+      "warhammer"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o monstro da 1ª temporada?",
+    "options": [
+      "Demogorgon",
+      "Mind Flayer",
+      "Vecna",
+      "Shadow Monster"
+    ],
+    "correct_index": 0
+  },
+    {
+        "question": "Quem é a mãe de Will Byers?",
+        "options": [
+          "Joyce", 
+          "Karen", 
+          "Nancy", 
+          "Suzy"
+        ],
+        "correct_index": 0
+    },
+    {
+        "question": "Qual personagem tem um relacionamento com Jonathan?",
+        "options": [
+        "Nancy", 
+        "Eleven", 
+        "Max", 
+        "Robin"
+      ],
+        "correct_index": 0
+    },
+    
+    {
+        "question": "Quem é o responsável por libertar Hopper da prisão russa?",
+        "options": [
+          "Eleven", 
+          "Mike", 
+          "Joyce", 
+          "Steve"
+        ],
+        "correct_index": 2
+    },
+    {
+        "question": "Qual é o verdadeiro nome de Eleven?",
+        "options": [
+          "July Hopper", 
+          "Jane Ives", 
+          "Mary Byers", 
+          "Jane Brennan"
+        ],
+        "correct_index": 1
+    }
+
+]

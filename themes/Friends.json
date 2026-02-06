@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Qual é o nome completo do Chandler?",
+    "options": [
+      "Chandler Muriel Bing",
+      "Chandler Michael Bing",
+      "Chandler Joseph Bing",
+      "Chandler Matthew Bing"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question": "Qual instrumento a Phoebe costuma tocar?",
+    "options": [
+      "Piano",
+      "Violão",
+      "Bateria",
+      "Flauta"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é a profissão da Rachel no início da série?",
+    "options": [
+      "Estilista",
+      "Gerente de loja",
+      "Garçonete",
+      "Fotógrafa"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Quem disse a frase famosa 'Nós estávamos dando um tempo!'?",
+    "options": [
+      "Joey",
+      "Chandler",
+      "Ross",
+      "Monica"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do café frequentado pelos amigos?",
+    "options": [
+      "Central Coffee",
+      "Coffee Friends",
+      "Central Perk",
+      "Friends Café"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual e nome da Ex-mulher lesbica de Ross? ",
+    "options": [
+      "Susan",
+      "Carol",
+      "Joanna",
+      "Rachel"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question": "Qual é a profissão do Ross?",
+    "options": [
+      "Arqueólogo",
+      "Historiador",
+      "Paleontólogo",
+      "Geólogo"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Quem se casa primeiro entre os amigos?",
+    "options": [
+      "Monica",
+      "Rachel",
+      "Phoebe",
+      "Carol"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question": "Qual é o nome do macaco do Ross?",
+    "options": [
+      "Marcel",
+      "Albert",
+      "George",
+      "Milo"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question": "Quem trabalha como chef de cozinha?",
+    "options": [
+      "Rachel",
+      "Phoebe",
+      "Monica",
+      "Janice"
+    ],
+    "correct_index": 2
+  }
+]

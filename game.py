@@ -1,6 +1,7 @@
 import pygame
 import sys
 import json
+import os
 try:
     import serial
 except ImportError:
@@ -24,7 +25,9 @@ class Game:
             self.init_serial()
             
         # Load Questions
-        self.qm = QuestionManager('questions.json')
+        self.qm = QuestionManager(filepath=None) # Start empty
+        self.available_themes = []
+        self.scan_themes()
         
         # Fonts
         self.font_large = pygame.font.Font(None, 74)
@@ -32,7 +35,7 @@ class Game:
         self.font_small = pygame.font.Font(None, 36)
         
         # Game State
-        self.state = "MENU" # MENU, PLAYING, FEEDBACK, GAMEOVER
+        self.state = "MENU" # MENU, THEME_SELECTION, PLAYING, FEEDBACK, GAMEOVER
         self.score = 0
         self.timer = TimerBar(50, 80, self.width - 100, 20, self.time_limit)
         
@@ -54,6 +57,23 @@ class Game:
                 return json.load(f)
         except FileNotFoundError:
             return {}
+
+    def scan_themes(self):
+        import os
+        self.available_themes = []
+        themes_dir = 'themes'
+        if os.path.exists(themes_dir):
+            for f in os.listdir(themes_dir):
+                if f.endswith('.json'):
+                    self.available_themes.append(f)
+        self.available_themes.sort()
+
+    def load_theme(self, index):
+        if 0 <= index < len(self.available_themes):
+            theme_file = self.available_themes[index]
+            self.qm.load_file(os.path.join('themes', theme_file))
+            self.state = "PLAYING"
+            self.load_new_question()
 
     def init_serial(self):
         if serial is None:
@@ -79,10 +99,11 @@ class Game:
 
     def reset_game(self):
         self.score = 0
-        self.qm.shuffle_questions()
-        self.qm.current_index = 0 # Ensure start from beginning
-        self.load_new_question()
-        self.state = "PLAYING"
+        self.scan_themes()
+        if not self.available_themes:
+            print("No themes found!")
+            return
+        self.state = "THEME_SELECTION"
 
     def load_new_question(self):
         self.timer.current_time = self.time_limit # Reset timer from config
@@ -108,6 +129,11 @@ class Game:
                             idx = int(line) - 1
                             self.check_answer(idx)
                             
+                    elif self.state == "THEME_SELECTION":
+                        if line.isdigit() and int(line) > 0:
+                            idx = int(line) - 1
+                            self.load_theme(idx)
+
                     elif self.state == "LOCKER_SELECTION":
                         if line in ['1', '2', '3', '4', '5', '6']:
                             # Send corresponding letter back
@@ -137,6 +163,13 @@ class Game:
             self.start_button.check_hover(mouse_pos)
             if self.start_button.is_clicked(event):
                 self.reset_game()
+        
+        elif self.state == "THEME_SELECTION":
+            # Keyboard selection for testing
+            if event.type == pygame.KEYDOWN:
+                 if event.unicode.isdigit() and event.unicode != '0':
+                     idx = int(event.unicode) - 1
+                     self.load_theme(idx)
                 
         elif self.state == "PLAYING":
             # Mouse Input
@@ -275,6 +308,22 @@ class Game:
                 pygame.draw.rect(surface, WHITE, (self.width//2 - 300, self.height//2 - 100, 600, 200), 5, border_radius=20)
                 
                 draw_multiline_text(surface, self.feedback_message, self.font_medium, WHITE, pygame.Rect(self.width//2 - 280, self.height//2 - 80, 560, 160))
+
+        elif self.state == "THEME_SELECTION":
+            draw_text_centered(surface, "Selecione o Tema", self.font_large, GOLD, (self.width//2, 100))
+            draw_text_centered(surface, "Pressione o número correspondente", self.font_small, LIGHT_GRAY, (self.width//2, 160))
+            
+            start_y = 220
+            for i, theme_file in enumerate(self.available_themes):
+                theme_name = theme_file.replace('.json', '').replace('_', ' ').title()
+                rect = pygame.Rect(self.width//2 - 300, start_y + i*60, 600, 50)
+                pygame.draw.rect(surface, DARK_PURPLE, rect, border_radius=8)
+                pygame.draw.rect(surface, GOLD, rect, 2, border_radius=8)
+                
+                # Number
+                draw_text_centered(surface, f"{i+1}.", self.font_medium, GOLD, (rect.x + 30, rect.centery))
+                # Name
+                draw_text_centered(surface, theme_name, self.font_medium, WHITE, rect.center)
 
         elif self.state == "LOCKER_SELECTION":
             draw_text_centered(surface, "Parabéns, você completou o Quiz!", self.font_medium, GOLD, (self.width//2, 150))
