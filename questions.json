@@ -1,0 +1,52 @@
+[
+    {
+        "question": "Qual feitiço é usado para desarmar um oponente?",
+        "options": ["Expelliarmus", "Avada Kedavra", "Lumos", "Accio"],
+        "correct_index": 0
+    },
+    {
+        "question": "Quem é o diretor de Hogwarts no primeiro livro?",
+        "options": ["Minerva McGonagall", "Severus Snape", "Alvo Dumbledore", "Rubeus Hagrid"],
+        "correct_index": 2
+    },
+    {
+        "question": "Qual é a casa de Harry Potter?",
+        "options": ["Sonserina", "Grifinória", "Corvinal", "Lufa-Lufa"],
+        "correct_index": 1
+    },
+    {
+        "question": "Qual animal é o símbolo da Sonserina?",
+        "options": ["Leão", "Águia", "Texugo", "Serpente"],
+        "correct_index": 3
+    },
+    {
+        "question": "Como se chama o mapa que mostra a localização de todos em Hogwarts?",
+        "options": ["Mapa dos Marotos", "Mapa Mundi", "Mapa do Tesouro", "Mapa de Hogsmeade"],
+        "correct_index": 0
+    },
+    {
+        "question": "Qual é a posição de Harry Potter no time de Quadribol?",
+        "options": ["Batedor", "Goleiro", "Apanhador", "Artilheiro"],
+        "correct_index": 2
+    },
+    {
+        "question": "Qual é o nome da coruja de Harry?",
+        "options": ["Errol", "Faísca", "Edwirges", "Bicuço"],
+        "correct_index": 2
+    },
+    {
+        "question": "O que o feitiço 'Lumos' faz?",
+        "options": ["Cria água", "Abre portas", "Cria luz", "Levita objetos"],
+        "correct_index": 2
+    },
+    {
+        "question": "Quem matou Dumbledore?",
+        "options": ["Bellatrix Lestrange", "Draco Malfoy", "Voldemort", "Severus Snape"],
+        "correct_index": 3
+    },
+    {
+        "question": "Qual horcrux foi destruída pelo dente de Basilisco?",
+        "options": ["O Diário de Tom Riddle", "O Medalhão de Slytherin", "A Taça de Hufflepuff", "O Anel de Gaunt"],
+        "correct_index": 0
+    }
+]

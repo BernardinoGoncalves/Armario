@@ -1,0 +1,9 @@
+{
+    "time_per_question": 15,
+    "window_title": "Quiz Inova Tec Log",
+    "intro_title": "Quiz Inova Tec Log",
+    "intro_subtitle": "Teste seus conhecimentos!",
+    "serial_port": "COM6",
+    "baud_rate": 9600,
+    "use_serial": true
+}
