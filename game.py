@@ -129,8 +129,9 @@ class Game:
                 except Exception as e:
                     print(f"Serial read error: {e}")
 
-    def handle_input(self, event):
-        mouse_pos = pygame.mouse.get_pos()
+    def handle_input(self, event, mouse_pos=None):
+        if mouse_pos is None:
+            mouse_pos = pygame.mouse.get_pos()
         
         if self.state == "MENU":
             self.start_button.check_hover(mouse_pos)
